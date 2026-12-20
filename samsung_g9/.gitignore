@@ -1,0 +1,6 @@
+/macos/build/
+*.app/
+*.icns
+*.zip
+*.exe
+*.dSYM/

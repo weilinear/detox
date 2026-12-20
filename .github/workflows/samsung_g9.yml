@@ -1,9 +1,21 @@
-name: Monitor-free tests
+name: Samsung G9 tests
 
-on: [push, pull_request]
+on:
+  push:
+    paths:
+      - 'samsung_g9/**'
+      - '.github/workflows/samsung_g9.yml'
+  pull_request:
+    paths:
+      - 'samsung_g9/**'
+      - '.github/workflows/samsung_g9.yml'
 
 permissions:
   contents: read
+
+defaults:
+  run:
+    working-directory: samsung_g9
 
 jobs:
   macos:
